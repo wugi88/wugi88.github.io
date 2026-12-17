@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-itunes-app" content="app-id=6835113095">
+  <title>TimeGold — Open Shared Focus Time</title>
+  <style>
+    :root {
+      --bg: #f5f7f6;
+      --card: #ffffff;
+      --text: #111827;
+      --sub: #6b7280;
+      --accent: #0f8a5f;
+      --accent-hover: #0b724e;
+      --border: rgba(0, 0, 0, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0e0d;
+        --card: #161b19;
+        --text: #f3f4f6;
+        --sub: #9ca3af;
+        --accent: #18a572;
+        --accent-hover: #1ec085;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 380px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    }
+    .badge {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 18px;
+      border-radius: 18px;
+      background: rgba(15, 138, 95, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+    }
+    h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.02em; }
+    p { font-size: 14px; line-height: 1.5; color: var(--sub); margin-bottom: 24px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    .btn-primary:active { opacity: 0.85; }
+    .btn-secondary {
+      background: transparent;
+      color: var(--sub);
+      border: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">⏳</div>
+    <h1 id="title">TimeGold Focus Time</h1>
+    <p id="desc">Tap below to open TimeGold and add this shared focus time to your Time Bank.</p>
+    <a id="openBtn" class="btn btn-primary" href="timegold://claim">Open in TimeGold</a>
+    <a id="storeBtn" class="btn btn-secondary" href="https://apps.apple.com/app/id6835113095">Get TimeGold on App Store</a>
+  </div>
+  <script>
+    (function () {
+      var search = window.location.search || "";
+      var deepLink = "timegold://claim" + search;
+      var openBtn = document.getElementById("openBtn");
+      var storeBtn = document.getElementById("storeBtn");
+      openBtn.href = deepLink;
+
+      var lang = (navigator.language || "en").toLowerCase();
+      if (lang.startsWith("ko")) {
+        document.documentElement.lang = "ko";
+        document.getElementById("title").textContent = "TimeGold 집중 시간 도착";
+        document.getElementById("desc").textContent = "아래 버튼을 눌러 TimeGold 앱에서 공유된 집중 시간을 시간 은행에 적립하세요.";
+        openBtn.textContent = "TimeGold 앱에서 열기";
+        storeBtn.textContent = "App Store에서 TimeGold 받기";
+      } else if (lang.startsWith("ja")) {
+        document.documentElement.lang = "ja";
+        document.getElementById("title").textContent = "TimeGold 集中時間が届きました";
+        document.getElementById("desc").textContent = "下のボタンをタップしてTimeGoldを開き、タイムバンクに記録を追加してください。";
+        openBtn.textContent = "TimeGoldで開く";
+        storeBtn.textContent = "App StoreでTimeGoldを入手";
+      } else if (lang.startsWith("de")) {
+        document.documentElement.lang = "de";
+        document.getElementById("title").textContent = "TimeGold Fokuszeit erhalten";
+        document.getElementById("desc").textContent = "Tippe unten, um TimeGold zu öffnen und diese Fokuszeit deiner Zeitbank hinzuzufügen.";
+        openBtn.textContent = "In TimeGold öffnen";
+        storeBtn.textContent = "TimeGold im App Store laden";
+      } else if (lang.startsWith("zh")) {
+        document.documentElement.lang = "zh-Hant";
+        document.getElementById("title").textContent = "收到 TimeGold 專注時間";
+        document.getElementById("desc").textContent = "點擊下方按鈕開啟 TimeGold，將這筆分享的專注時間存入時間銀行。";
+        openBtn.textContent = "在 TimeGold 中開啟";
+        storeBtn.textContent = "在 App Store 下載 TimeGold";
+      }
+
+      if (search.indexOf("z=") !== -1 || search.indexOf("d=") !== -1) {
+        setTimeout(function () {
+          window.location.href = deepLink;
+        }, 250);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "J2NW5K9G3K.wugi.TimeBank"
+        ],
+        "components": [
+          {
+            "/": "/timegold/claim*",
+            "comment": "TimeGold family session transfer links"
+          }
+        ]
+      }
+    ]
+  }
+}
