@@ -12,6 +12,10 @@
       support: "https://bronzed-leotard-c66.notion.site/VoiceGold-Support-427d1363d57280fca3bcd20033b97b3f",
       privacy: "https://bronzed-leotard-c66.notion.site/VoiceGold-Privacy-Policy-427d1363d57280d080b7dd83ecb1a6e4",
     },
+    de: {
+      support: "https://bronzed-leotard-c66.notion.site/VoiceGold-Support-427d1363d57280fca3bcd20033b97b3f",
+      privacy: "https://bronzed-leotard-c66.notion.site/VoiceGold-Privacy-Policy-427d1363d57280d080b7dd83ecb1a6e4",
+    },
   };
 
   const TRANSLATIONS = {
@@ -512,6 +516,171 @@
         contact: "お問い合わせ",
       },
     },
+    de: {
+      metaTitle: "VoiceGold — 100 % On-Device KI-Sprachrekorder für iPhone, iPad & Mac",
+      metaDesc:
+        "Privat aufnehmen ohne Cloud-Upload. VoiceGold bietet 100 % lokale KI-Transkription, automatische Sprechertrennung, smarte Zusammenfassungen und Offline-Gedächtnis-Chat auf iPhone, iPad & Mac. Einmal zahlen, für immer nutzen.",
+      nav: {
+        features: "Funktionen",
+        showcase: "Galerie",
+        privacy: "Datenschutz",
+        pricing: "Preise",
+        faq: "FAQ",
+        download: "Laden",
+      },
+      hero: {
+        badge: "100 % On-Device KI · iPhone · iPad · Mac",
+        titleLine1: "Privat aufnehmen.",
+        titleLine2: "Alles behalten.",
+        subtitle:
+          "Sofortige Offline-Transkription, automatische Sprechertrennung, smarte Zusammenfassungen und privater KI-Gedächtnis-Chat – 100 % lokal auf deinem Apple-Gerät. Ohne Cloud-Upload. Ohne Abo.",
+        ctaPrimary: "Im App Store laden",
+        ctaSecondary: "Funktionen ansehen",
+        trust1: "0 Bytes an Server gesendet",
+        trust2: "Einmalkauf, kein Abo",
+        trust3: "iPhone · iPad · Mac",
+        trust4: "EN · KO · JA · DE",
+      },
+      features: {
+        kicker: "FÜR ECHTE GESPRÄCHE ENTWICKELT",
+        title: "Alles, was ein moderner KI-Rekorder können sollte – ganz ohne Cloud",
+        desc:
+          "Nativ für Apple Silicon entwickelt, damit jedes Wort privat, schnell und selbst im Flugmodus durchsuchbar bleibt.",
+        f1Title: "100 % lokale On-Device-Transkription",
+        f1Desc:
+          "Angetrieben von Apples On-Device-Sprach-Engine und Silero-Stimmerkennung. Transkribiere Meetings, Vorlesungen und Sprachnotizen auf Deutsch, Englisch, Koreanisch und Japanisch – komplett offline.",
+        f1Chip1: "Komplett offline",
+        f1Chip2: "Kein Server-Upload",
+        f1Chip3: "EN · KO · JA · DE",
+        f2Title: "Automatische Sprechertrennung",
+        f2Desc:
+          "Erkennt automatisch, wer was gesagt hat. Hinterlege einmalig deine Stimme sowie Kolleginnen, Kollegen oder Familie, damit künftige Gespräche direkt mit Namen beschriftet werden.",
+        f3Title: "6 situationsbezogene Zusammenfassungen",
+        f3Desc:
+          "Verwandle lange Gespräche in klare Agenden, Beschlüsse und Aufgaben. Tippe auf einen Zeitstempel, um auf die Sekunde genau zum Originalton zu springen.",
+        f4Title: "Offline KI-Gedächtnis-Chat & 1-Tipp-Kalender",
+        f4Desc:
+          "Stelle mit lokaler Gemma-KI natürliche Fragen über all deine Aufnahmen hinweg. Erhalte geprüfte Antworten mit anklickbaren Audio-Quellen und übernimm Termine mit einem Tipp in Apple Kalender & Erinnerungen.",
+        f4Chip1: "Audio-Quellen",
+        f4Chip2: "Apple Kalender",
+        f4Chip3: "Apple Erinnerungen",
+        f5Title: "Mac System-Audio-Aufnahme",
+        f5Desc:
+          "Zeichne Zoom, Google Meet, Microsoft Teams oder Online-Vorlesungen direkt auf dem Mac auf – ganz ohne störende Meeting-Bots. Synchronisation erfolgt privat über deine eigene iCloud.",
+        f6Title: "Sofortstart & Markdown-Export",
+        f6Desc:
+          "Starte Aufnahmen in 1 Sekunde per Action Button, Siri, Kurzbefehlen, Widgets oder Live-Aktivitäten. Importiere aus Sprachmemos oder exportiere sauberes Markdown direkt nach Notion & Obsidian.",
+      },
+      showcase: {
+        kicker: "APPLE-ÖKOSYSTEM-ERLEBNIS",
+        title: "Nahtlos auf Mac, iPhone und iPad",
+        desc:
+          "Entdecke echte Screenshots in deiner gewählten Sprache. Klicke auf eine Ansicht für die volle Auflösung.",
+        macTab1: "Smarte Zusammenfassung",
+        macTab2: "Offline KI-Chat",
+        macTab3: "Sprecher-Transkript",
+        macTab4: "System-Audio-Aufnahme",
+        macCaptions: {
+          summary: {
+            title: "Agenda, Beschlüsse & Aufgaben – in Sekunden bereit",
+            desc: "Prüfe strukturierte Meeting-Ergebnisse und übernimm Fristen mit einem Klick direkt in Apple Kalender oder Erinnerungen.",
+          },
+          askai: {
+            title: "Stelle der KI Fragen zu all deinen Aufnahmen",
+            desc: "Durchsuche dein gesamtes Audioarchiv lokal auf dem Mac. Springe direkt zu zitierten Stellen und erstelle Notizen offline.",
+          },
+          transcript: {
+            title: "Vollständiges Sprecher-Transkript mit Audio-Sync",
+            desc: "Jede Aussage ist nach Sprecher getrennt und mit Zeitstempeln versehen – prüfe den genauen Wortlaut mit einem Klick.",
+          },
+          record: {
+            title: "Stille System-Audio- & Mikrofonaufnahme für Meetings",
+            desc: "Nimm Zoom, Meet oder Teams nativ auf dem Mac ohne Cloud-Bots auf – inklusive automatischem privatem iCloud-Sync.",
+          },
+        },
+        cardTitles: [
+          "Privat aufnehmen — Ohne Cloud-Upload",
+          "Smarte Zusammenfassungen & Sprechertrennung",
+          "KI fragen & direkt zum Originalton springen",
+          "Jedes Wort in Sekunden finden",
+          "Privater iCloud-Sync & Timeline",
+          "Einmal zahlen — VoiceGold Pro für immer nutzen",
+        ],
+      },
+      privacy: {
+        kicker: "DATENSCHUTZ DURCH ARCHITEKTUR",
+        title: "Deine Stimme bleibt auf deinem Gerät. Punkt.",
+        desc:
+          "Die meisten KI-Rekorder laden vertrauliche Gespräche auf fremde Server hoch und verlangen jeden Monat Gebühren für deine eigenen Worte. VoiceGold dreht das Modell komplett um.",
+        vgSub: "100 % On-Device · Einmalkauf",
+        vg1: "Audio & KI-Modelle laufen zu 100 % lokal auf deinem Apple-Gerät",
+        vg2: "Keine externen Server, kein Konto, kein KI-Training mit deiner Stimme",
+        vg3: "Einmaliger Lebenslang-Kauf — keine monatliche Abo-Müdigkeit",
+        vg4: "Unbegrenzte Transkriptionsminuten & Offline KI-Gedächtnis-Chat",
+        vg5: "Leise Mac System-Audio-Aufnahme — keine Bots in deinen Meetings",
+        vg6: "Optionale Synchronisation ausschließlich über deine private Apple iCloud",
+        otherTitle: "Cloud-KI-Rekorder",
+        otherSub: "Serverabhängig · Monatliche Gebühren",
+        o1: "Laden sensible Audiodateien auf fremde Cloud-Server hoch",
+        o2: "Erzwingen Konto-Login und dauerhafte Internetverbindung",
+        o3: "15–30 € jeden einzelnen Monat (180–360 € pro Jahr)",
+        o4: "Strenge Minutenlimits oder teure Enterprise-Tarife",
+        o5: "Aufdringliche Bots melden sich in Zoom- oder Meet-Calls an",
+        o6: "Deine Aufnahmen liegen auf fremder Server-Infrastruktur",
+      },
+      pricing: {
+        kicker: "EINFACHE, EHRLICHE PREISE",
+        title: "Einmal zahlen. Für immer nutzen.",
+        desc:
+          "Starte kostenlos und ohne Registrierung. Schalte mit einem einzigen Einmalkauf unbegrenzten Zugang auf iPhone, iPad und Mac frei — inklusive Familienfreigabe.",
+        freeName: "Kostenloser Start",
+        freePrice: "0 €",
+        freeUnit: "Keine Registrierung nötig",
+        freeDesc: "Erlebe die volle Leistung von VoiceGold, bevor du dich entscheidest.",
+        freeF1: "Die ersten 3 Aufnahmen ohne Zeitlimit (alle Pro-Funktionen)",
+        freeF2: "Danach 5 kostenlose KI-Transkriptionen pro Monat (bis 10 Min.)",
+        freeF3: "100 % On-Device-Datenschutz ab der ersten Sekunde",
+        freeF4: "Verfügbar auf iPhone, iPad und Mac",
+        freeCta: "Kostenlos im App Store testen",
+        proBadge: "EINMALKAUF · KEIN ABO",
+        proName: "VoiceGold Pro Lebenslang",
+        proPrice: "22,99 €",
+        proUnit: "Einmalkauf · Familienfreigabe",
+        proDesc: "Weniger als 1–2 Monate Cloud-Abo – dauerhaft deins.",
+        proF1: "Unbegrenzte On-Device-Transkription (EN · KO · JA · DE) ohne Zeitlimit",
+        proF2: "Automatische Sprechertrennung & eigene Stimmprofile",
+        proF3: "6 situationsbezogene KI-Zusammenfassungen & 1-Sek.-Zeitsprung",
+        proF4: "Unbegrenzter Offline KI-Chat + Apple Kalender & Erinnerungen",
+        proF5: "1-Tipp-Markdown-Export für Notion & Obsidian",
+        proF6: "Universeller Zugang für iPhone, iPad & Mac + privater iCloud-Sync",
+        proCta: "VoiceGold im App Store laden",
+      },
+      faq: {
+        title: "Häufig gestellte Fragen",
+        q1: "Verlassen meine Audioaufnahmen jemals mein Gerät?",
+        a1: "Niemals. VoiceGold führt Stimmerkennung, Transkription, Sprechertrennung, Zusammenfassung und KI-Suche zu 100 % lokal auf deinem iPhone, iPad oder Mac aus. Wenn du iCloud-Sync aktivierst, werden Daten ausschließlich über dein privates Apple iCloud-Konto synchronisiert.",
+        q2: "Ist es wirklich ein Einmalkauf ohne laufendes Abo?",
+        a2: "Ja. Da die gesamte KI-Verarbeitung direkt auf deinem Apple-Silicon-Gerät statt auf teuren Cloud-APIs läuft, fallen keine monatlichen Serverkosten an. Zahle einmal für VoiceGold Pro Lebenslang und stelle deinen Kauf jederzeit auf neuen Apple-Geräten wieder her.",
+        q3: "Gilt ein Kauf für iPhone, iPad und Mac zusammen?",
+        a3: "Ja! VoiceGold ist eine universelle Apple-App. Mit VoiceGold Pro Lebenslang schaltest du Pro auf deinem iPhone, iPad und Mac mit demselben Apple Account frei — die Apple-Familienfreigabe wird ebenfalls unterstützt.",
+        q4: "Kann ich Zoom, Teams oder Google Meet auf dem Mac aufnehmen?",
+        a4: "Ja. VoiceGold für Mac bietet eine native System-Audio-Aufnahme, mit der du Online-Meetings und Vorlesungen sauber zusammen mit deinem Mikrofon mitschneiden kannst — ganz ohne externen Meeting-Bot.",
+        q5: "Welche Sprachen werden unterstützt?",
+        a5: "VoiceGold unterstützt On-Device-Transkription, Sprechertrennung und KI-Zusammenfassungen auf Deutsch, Englisch, Koreanisch und Japanisch — die gewünschte Ausgabesprache der Zusammenfassung lässt sich sogar unabhängig wählen.",
+      },
+      bottomCta: {
+        title: "Mach jedes Gespräch zu privatem, durchsuchbarem Wissen.",
+        desc: "Lade VoiceGold noch heute kostenlos auf iPhone, iPad und Mac.",
+      },
+      footer: {
+        tagline: "100 % On-Device KI-Sprachrekorder für iPhone, iPad & Mac.",
+        appStore: "App Store",
+        support: "Support",
+        privacy: "Datenschutz",
+        eula: "Nutzungsbedingungen (EULA)",
+        contact: "Kontakt",
+      },
+    },
   };
 
   let currentLang = detectInitialLang();
@@ -523,14 +692,15 @@
   function detectInitialLang() {
     const params = new URLSearchParams(window.location.search);
     const paramLang = (params.get("lang") || "").toLowerCase();
-    if (["en", "ko", "ja"].includes(paramLang)) return paramLang;
+    if (["en", "ko", "ja", "de"].includes(paramLang)) return paramLang;
 
     const stored = localStorage.getItem("vg_lang");
-    if (stored && ["en", "ko", "ja"].includes(stored)) return stored;
+    if (stored && ["en", "ko", "ja", "de"].includes(stored)) return stored;
 
     const nav = (navigator.language || "en").toLowerCase();
     if (nav.startsWith("ko")) return "ko";
     if (nav.startsWith("ja")) return "ja";
+    if (nav.startsWith("de")) return "de";
     return "en";
   }
 
