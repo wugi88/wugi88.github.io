@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoiceGold — 100% On-Device AI Voice Recorder for iPhone, iPad &amp; Mac</title>
+  <meta
+    name="description"
+    content="Record privately with zero cloud uploads. VoiceGold brings 100% on-device AI transcription, speaker separation, custom summaries, and offline memory chat to iPhone, iPad, and Mac. Pay once, own forever."
+  />
+  <meta name="theme-color" content="#07090f" />
+  <meta name="apple-itunes-app" content="app-id=6841306240" />
+
+  <link rel="canonical" href="https://wugi88.github.io/voicegold/" />
+  <link rel="alternate" hreflang="en" href="https://wugi88.github.io/voicegold/?lang=en" />
+  <link rel="alternate" hreflang="ko" href="https://wugi88.github.io/voicegold/?lang=ko" />
+  <link rel="alternate" hreflang="ja" href="https://wugi88.github.io/voicegold/?lang=ja" />
+  <link rel="alternate" hreflang="x-default" href="https://wugi88.github.io/voicegold/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VoiceGold" />
+  <meta property="og:url" content="https://wugi88.github.io/voicegold/" />
+  <meta property="og:title" content="VoiceGold — Record Privately. Own Forever." />
+  <meta
+    property="og:description"
+    content="100% on-device AI transcription, automatic speaker separation, smart summaries &amp; offline memory chat for iPhone, iPad, and Mac. No subscription."
+  />
+  <meta property="og:image" content="https://wugi88.github.io/voicegold/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VoiceGold — 100% On-Device AI Voice Recorder" />
+  <meta
+    name="twitter:description"
+    content="Zero cloud uploads. Unlimited offline AI transcription, speaker separation, and memory chat. One-time purchase."
+  />
+  <meta name="twitter:image" content="https://wugi88.github.io/voicegold/assets/og-image.jpg" />
+
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "VoiceGold",
+      "operatingSystem": "iOS, iPadOS, macOS",
+      "applicationCategory": "ProductivityApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "url": "https://wugi88.github.io/voicegold/",
+      "image": "https://wugi88.github.io/voicegold/assets/og-image.jpg",
+      "screenshot": "https://wugi88.github.io/voicegold/assets/mac/en_summary.webp",
+      "downloadUrl": "https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240",
+      "description": "100% on-device AI voice recorder with offline transcription, automatic speaker separation, custom summaries, and AI memory chat."
+    }
+  </script>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-gold"></div>
+    <div class="orb orb-cyan"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="VoiceGold Home">
+        <img src="./assets/icon.webp" alt="VoiceGold App Icon" class="brand-icon" width="36" height="36" />
+        <span class="brand-name">VoiceGold</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#showcase" data-i18n="nav.showcase">Gallery</a>
+        <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+        </div>
+
+        <a
+          href="https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-sm nav-cta"
+          data-i18n="nav.download"
+        >Download</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#features" class="mobile-link" data-i18n="nav.features">Features</a>
+        <a href="#showcase" class="mobile-link" data-i18n="nav.showcase">Gallery</a>
+        <a href="#privacy" class="mobile-link" data-i18n="nav.privacy">Privacy</a>
+        <a href="#pricing" class="mobile-link" data-i18n="nav.pricing">Pricing</a>
+        <a href="#faq" class="mobile-link" data-i18n="nav.faq">FAQ</a>
+        <div class="mobile-lang-row">
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+        </div>
+        <a
+          href="https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-full"
+          data-i18n="hero.ctaPrimary"
+        >Download on the App Store</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">100% On-Device AI · iPhone · iPad · Mac</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLine1">Record Privately.</span>
+            <span class="text-gold-gradient" data-i18n="hero.titleLine2">Remember Everything.</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Instant offline transcription, automatic speaker separation, smart summaries, and private AI memory chat — processed 100% on your Apple device. Zero cloud uploads. No subscription.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold btn-lg appstore-btn"
+            >
+              <svg class="apple-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.66-.8 1.11-1.91.99-3.02-.95.04-2.11.64-2.79 1.44-.61.7-.115 1.84-1.01 2.93 1.07.08 2.16-.54 2.81-1.35z" />
+              </svg>
+              <span data-i18n="hero.ctaPrimary">Download on the App Store</span>
+            </a>
+
+            <a href="#showcase" class="btn btn-glass btn-lg" data-i18n="hero.ctaSecondary">
+              See It in Action
+            </a>
+          </div>
+
+          <ul class="trust-strip" aria-label="Key highlights">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2.5l6 2.5v4.8c0 3.7-2.5 6.8-6 7.7-3.5-.9-6-4-6-7.7V5l6-2.5z"/><path d="M7.5 10.2l1.7 1.7 3.4-3.6"/></svg>
+              <span data-i18n="hero.trust1">0 Bytes Sent to Servers</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M7.5 10.2l1.8 1.8 3.5-3.8"/></svg>
+              <span data-i18n="hero.trust2">Pay Once, Own Forever</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="4" width="11" height="8.5" rx="1.6"/><rect x="13" y="7" width="4.5" height="8.5" rx="1.2"/></svg>
+              <span data-i18n="hero.trust3">iPhone · iPad · Mac</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M2.8 10h14.4M10 2.8c2 2 2.8 4.5 2.8 7.2S12 15.2 10 17.2C8 15.2 7.2 12.7 7.2 10S8 4.8 10 2.8z"/></svg>
+              <span data-i18n="hero.trust4">EN · KO · JA · DE</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Dual-Device Hero Stage -->
+        <div class="hero-stage reveal">
+          <div class="stage-glow" aria-hidden="true"></div>
+
+          <figure class="hero-mac-frame">
+            <img
+              id="heroMacImg"
+              src="./assets/mac/en_summary.webp"
+              alt="VoiceGold on Mac showing meeting summary, speaker labels, and one-tap Calendar actions"
+              class="hero-mac-img clickable-zoom"
+              loading="eager"
+              decoding="async"
+            />
+          </figure>
+
+          <figure class="hero-iphone-frame">
+            <div class="iphone-bezel">
+              <div class="iphone-island" aria-hidden="true"></div>
+              <img
+                id="heroIphoneImg"
+                src="./assets/hero/en_iphone.webp"
+                alt="VoiceGold on iPhone showing Offline AI Memory Chat with audio citations"
+                class="hero-iphone-img clickable-zoom"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="features.kicker">BUILT FOR REAL CONVERSATIONS</span>
+          <h2 class="section-title" data-i18n="features.title">Everything a modern AI recorder should be — without the cloud</h2>
+          <p class="section-desc" data-i18n="features.desc">
+            Engineered natively for Apple Silicon so every word stays private, fast, and searchable even in Airplane Mode.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-4 reveal">
+            <div class="card-icon icon-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v5.5c0 4.5-3 8.3-7 9.5-4-1.2-7-5-7-9.5V6l7-3z"/><path d="M9 12.2l2 2 4-4.2"/></svg>
+            </div>
+            <h3 data-i18n="features.f1Title">100% On-Device Transcription</h3>
+            <p data-i18n="features.f1Desc">
+              Powered by Apple’s on-device speech engine and Silero voice activity detection. Transcribe meetings, lectures, and voice memos in English, Korean, Japanese, and German — completely offline.
+            </p>
+            <div class="chip-row">
+              <span class="chip" data-i18n="features.f1Chip1">Works Offline</span>
+              <span class="chip" data-i18n="features.f1Chip2">Zero Server Upload</span>
+              <span class="chip" data-i18n="features.f1Chip3">EN · KO · JA · DE</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-2 reveal">
+            <div class="card-icon icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.8" cy="9.5" r="2.4"/><path d="M16.8 14.5c2 0 3.7 1.3 4.2 3.8"/></svg>
+            </div>
+            <h3 data-i18n="features.f2Title">Auto Speaker Separation</h3>
+            <p data-i18n="features.f2Desc">
+              Automatically detects who said what. Enroll your voice, teammates, or family members once so future conversations label speakers by name.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-2 reveal">
+            <div class="card-icon icon-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M18.5 16l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/></svg>
+            </div>
+            <h3 data-i18n="features.f3Title">6 Situation-Aware Summaries</h3>
+            <p data-i18n="features.f3Desc">
+              Turn hour-long discussions into crisp agendas, decisions, and action items. Tap any timestamp to jump straight to the exact second of original audio.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-4 reveal">
+            <div class="card-icon icon-violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6.5A2.5 2.5 0 016.5 4h11A2.5 2.5 0 0120 6.5v7A2.5 2.5 0 0117.5 16H10l-4.5 4v-4H6.5A2.5 2.5 0 014 13.5v-7z"/><path d="M8.5 9.5h7M8.5 12.5h4.5"/></svg>
+            </div>
+            <h3 data-i18n="features.f4Title">Offline AI Memory Chat &amp; 1-Tap Calendar</h3>
+            <p data-i18n="features.f4Desc">
+              Ask natural questions across all your past recordings using local Gemma AI. Get verified answers with clickable audio citations, then add promised meetings or tasks to Apple Calendar &amp; Reminders in one tap.
+            </p>
+            <div class="chip-row">
+              <span class="chip" data-i18n="features.f4Chip1">Audio Citations</span>
+              <span class="chip" data-i18n="features.f4Chip2">Apple Calendar</span>
+              <span class="chip" data-i18n="features.f4Chip3">Apple Reminders</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-3 reveal">
+            <div class="card-icon icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8.5 10h.01M12 8.5v3M15.5 9.2v1.6"/></svg>
+            </div>
+            <h3 data-i18n="features.f5Title">Mac System Audio Capture</h3>
+            <p data-i18n="features.f5Desc">
+              Record Zoom, Google Meet, Microsoft Teams, or online lectures directly on your Mac — no awkward meeting bots required. Everything syncs privately via your own iCloud.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-3 reveal">
+            <div class="card-icon icon-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0-12l-4 4m4-4l4 4"/><path d="M5 14v4a2 2 0 002 2h10a2 2 0 002-2v-4"/></svg>
+            </div>
+            <h3 data-i18n="features.f6Title">Instant Capture &amp; Markdown Export</h3>
+            <p data-i18n="features.f6Desc">
+              Start recording in 1 second via Action Button, Siri, Shortcuts, Widgets, or Live Activities. Import from Voice Memos or export clean Markdown straight to Notion &amp; Obsidian.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Showcase Gallery (Mac / iPhone / iPad) -->
+    <section class="section showcase-section" id="showcase">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="showcase.kicker">APPLE ECOSYSTEM EXPERIENCE</span>
+          <h2 class="section-title" data-i18n="showcase.title">Seamless across Mac, iPhone, and iPad</h2>
+          <p class="section-desc" data-i18n="showcase.desc">
+            Explore real screenshots in your selected language. Click any screen to inspect full resolution.
+          </p>
+        </div>
+
+        <!-- Device Switcher -->
+        <div class="device-switcher-wrap reveal">
+          <div class="device-switcher" role="tablist" aria-label="Choose device gallery">
+            <button type="button" class="device-tab active" role="tab" aria-selected="true" data-device="mac">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="3.5" width="15" height="10" rx="1.6"/><path d="M1 16h18"/></svg>
+              <span>Mac</span>
+            </button>
+            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device="iphone">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5.5" y="2" width="9" height="16" rx="2"/><path d="M9 15.2h2"/></svg>
+              <span>iPhone</span>
+            </button>
+            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device="ipad">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="2.2" width="13" height="15.6" rx="1.8"/><path d="M9.2 15.5h1.6"/></svg>
+              <span>iPad</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mac Showcase Panel -->
+        <div class="showcase-panel active" id="panel-mac" role="tabpanel">
+          <div class="mac-feature-tabs" role="tablist" aria-label="Mac screens">
+            <button type="button" class="mac-tab active" data-mac-key="summary" data-i18n="showcase.macTab1">Smart Summary &amp; Actions</button>
+            <button type="button" class="mac-tab" data-mac-key="askai" data-i18n="showcase.macTab2">Offline AI Chat</button>
+            <button type="button" class="mac-tab" data-mac-key="transcript" data-i18n="showcase.macTab3">Speaker Transcript</button>
+            <button type="button" class="mac-tab" data-mac-key="record" data-i18n="showcase.macTab4">System Audio Capture</button>
+          </div>
+
+          <div class="mac-stage-card reveal">
+            <div class="mac-stage-caption">
+              <h3 id="macCaptionTitle"></h3>
+              <p id="macCaptionDesc"></p>
+            </div>
+            <div class="mac-stage-frame">
+              <img
+                id="macShowcaseImg"
+                src="./assets/mac/en_summary.webp"
+                alt="VoiceGold for Mac screenshot"
+                class="mac-showcase-img clickable-zoom"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- iPhone 6-Pack Panel -->
+        <div class="showcase-panel" id="panel-iphone" role="tabpanel" hidden>
+          <div class="cards-grid cards-grid-iphone" id="iphoneGallery"></div>
+        </div>
+
+        <!-- iPad 6-Pack Panel -->
+        <div class="showcase-panel" id="panel-ipad" role="tabpanel" hidden>
+          <div class="cards-grid cards-grid-ipad" id="ipadGallery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Comparison Section -->
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="privacy.kicker">PRIVACY BY ARCHITECTURE</span>
+          <h2 class="section-title" data-i18n="privacy.title">Your voice stays on your device. Period.</h2>
+          <p class="section-desc" data-i18n="privacy.desc">
+            Most AI note-takers upload private meetings to remote servers and charge you every month to access your own words. VoiceGold flips the model completely.
+          </p>
+        </div>
+
+        <div class="compare-grid reveal">
+          <div class="compare-card compare-voicegold">
+            <div class="compare-header">
+              <img src="./assets/icon.webp" alt="" class="compare-icon" width="32" height="32" />
+              <div>
+                <h3>VoiceGold</h3>
+                <span class="compare-sub" data-i18n="privacy.vgSub">100% On-Device · Pay Once</span>
+              </div>
+            </div>
+            <ul class="compare-list">
+              <li class="pro"><span class="mark">✓</span><span data-i18n="privacy.vg1">Audio &amp; AI models run 100% locally on your Apple device</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="privacy.vg2">Zero external servers, zero accounts, zero AI training on your voice</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="privacy.vg3">One-time lifetime purchase — no monthly subscription fatigue</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="privacy.vg4">Unlimited transcription minutes &amp; offline AI memory chat</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="privacy.vg5">Quiet Mac system audio recording — no meeting bots joining your calls</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="privacy.vg6">Optional sync strictly through your own private Apple iCloud</span></li>
+            </ul>
+          </div>
+
+          <div class="compare-card compare-others">
+            <div class="compare-header">
+              <div class="compare-other-dot" aria-hidden="true">☁</div>
+              <div>
+                <h3 data-i18n="privacy.otherTitle">Cloud AI Recorders</h3>
+                <span class="compare-sub" data-i18n="privacy.otherSub">Server-Dependent · Monthly Fees</span>
+              </div>
+            </div>
+            <ul class="compare-list">
+              <li class="con"><span class="mark">✕</span><span data-i18n="privacy.o1">Uploads sensitive audio files to third-party cloud servers</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="privacy.o2">Requires account login and constant internet connection</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="privacy.o3">$15–$30 every single month ($180–$360/year)</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="privacy.o4">Strict monthly minute caps or expensive enterprise tiers</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="privacy.o5">Intrusive bots announce themselves in Zoom or Meet calls</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="privacy.o6">Your recordings live on someone else’s infrastructure</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="pricing.kicker">SIMPLE, HONEST PRICING</span>
+          <h2 class="section-title" data-i18n="pricing.title">Pay once. Own it forever.</h2>
+          <p class="section-desc" data-i18n="pricing.desc">
+            Start free with zero sign-up. Upgrade once to unlock unlimited lifetime access across iPhone, iPad, and Mac — with Family Sharing included.
+          </p>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <!-- Free Tier -->
+          <article class="price-card">
+            <div class="price-top">
+              <span class="plan-label" data-i18n="pricing.freeName">Free Starter</span>
+              <div class="price-value">
+                <span class="price-amount" data-i18n="pricing.freePrice">$0</span>
+                <span class="price-unit" data-i18n="pricing.freeUnit">No sign-up required</span>
+              </div>
+              <p class="price-note" data-i18n="pricing.freeDesc">
+                Experience the full power of VoiceGold before deciding.
+              </p>
+            </div>
+            <ul class="plan-features">
+              <li><span>✓</span><span data-i18n="pricing.freeF1">First 3 recordings completely unlimited in length (all Pro features)</span></li>
+              <li><span>✓</span><span data-i18n="pricing.freeF2">Then 5 free AI transcriptions every month (up to 10 min each)</span></li>
+              <li><span>✓</span><span data-i18n="pricing.freeF3">100% on-device privacy from day one</span></li>
+              <li><span>✓</span><span data-i18n="pricing.freeF4">Available on iPhone, iPad, and Mac</span></li>
+            </ul>
+            <a
+              href="https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass btn-full"
+              data-i18n="pricing.freeCta"
+            >Try Free on App Store</a>
+          </article>
+
+          <!-- Pro Lifetime Tier -->
+          <article class="price-card price-card-pro">
+            <div class="pro-badge" data-i18n="pricing.proBadge">ONE-TIME LIFETIME · NO SUBSCRIPTION</div>
+            <div class="price-top">
+              <span class="plan-label" data-i18n="pricing.proName">VoiceGold Pro Lifetime</span>
+              <div class="price-value">
+                <span class="price-amount text-gold-gradient" data-i18n="pricing.proPrice">$19.99</span>
+                <span class="price-unit" data-i18n="pricing.proUnit">One-time purchase · Family Sharing</span>
+              </div>
+              <p class="price-note" data-i18n="pricing.proDesc">
+                Less than 1–2 months of a cloud subscription, yours forever.
+              </p>
+            </div>
+            <ul class="plan-features">
+              <li><span>✓</span><span data-i18n="pricing.proF1">Unlimited on-device transcription (EN · KO · JA · DE) with no time caps</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF2">Automatic speaker separation &amp; custom voice profiles</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF3">6 situation-based AI summaries &amp; 1-second timestamp jump</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF4">Unlimited offline AI Memory Chat + Apple Calendar &amp; Reminders</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF5">One-tap Notion &amp; Obsidian Markdown export</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF6">Universal iPhone, iPad &amp; Mac access + private iCloud sync</span></li>
+            </ul>
+            <a
+              href="https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold btn-full"
+              data-i18n="pricing.proCta"
+            >Get VoiceGold on App Store</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head reveal">
+          <span class="section-kicker">FAQ</span>
+          <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">Does my audio ever leave my device?</summary>
+            <p data-i18n="faq.a1">
+              Never. VoiceGold performs voice activity detection, transcription, speaker separation, summarization, and AI memory search 100% locally on your iPhone, iPad, or Mac. If you turn on iCloud Sync, data syncs exclusively through your private Apple iCloud account.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">Is it really a one-time payment with no recurring subscription?</summary>
+            <p data-i18n="faq.a2">
+              Yes. Because all AI inference runs on your own Apple Silicon device instead of expensive cloud APIs, we don’t need to charge monthly server fees. Pay once for VoiceGold Pro Lifetime and restore your purchase anytime on future Apple devices.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">Does one purchase cover iPhone, iPad, and Mac?</summary>
+            <p data-i18n="faq.a3">
+              Yes! VoiceGold is a universal Apple app. Purchasing VoiceGold Pro Lifetime unlocks Pro across your iPhone, iPad, and Mac signed into the same Apple Account — and Family Sharing is enabled too.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">Can I record Zoom, Teams, or Google Meet calls on Mac?</summary>
+            <p data-i18n="faq.a4">
+              Yes. VoiceGold for Mac includes native System Audio Capture, letting you record online meetings and lectures cleanly alongside your microphone without inviting any external bot into the call.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q5">Which languages are supported?</summary>
+            <p data-i18n="faq.a5">
+              VoiceGold supports on-device transcription, speaker separation, and AI summarization in English, Korean, Japanese, and German — and you can even choose your preferred summary output language independently.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-box reveal">
+          <img src="./assets/icon.webp" alt="VoiceGold Icon" class="cta-icon" width="76" height="76" />
+          <h2 data-i18n="bottomCta.title">Turn every conversation into private, searchable gold.</h2>
+          <p data-i18n="bottomCta.desc">
+            Download VoiceGold free on iPhone, iPad, and Mac today.
+          </p>
+          <a
+            href="https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gold btn-lg appstore-btn"
+          >
+            <svg class="apple-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.66-.8 1.11-1.91.99-3.02-.95.04-2.11.64-2.79 1.44-.61.7-.115 1.84-1.01 2.93 1.07.08 2.16-.54 2.81-1.35z" />
+            </svg>
+            <span data-i18n="hero.ctaPrimary">Download on the App Store</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="./assets/icon.webp" alt="VoiceGold" class="brand-icon" width="28" height="28" />
+          <span class="brand-name">VoiceGold</span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          100% On-Device AI Voice Recorder for iPhone, iPad &amp; Mac.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a
+          href="https://apps.apple.com/app/voicegold-ai-voice-recorder/id6841306240"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.appStore"
+        >App Store</a>
+        <a
+          id="supportLink"
+          href="https://bronzed-leotard-c66.notion.site/VoiceGold-Support-427d1363d57280fca3bcd20033b97b3f"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.support"
+        >Support</a>
+        <a
+          id="privacyLink"
+          href="https://bronzed-leotard-c66.notion.site/VoiceGold-Privacy-Policy-427d1363d57280d080b7dd83ecb1a6e4"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.privacy"
+        >Privacy Policy</a>
+        <a
+          href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.eula"
+        >Terms (EULA)</a>
+        <a href="mailto:wugi88@gmail.com" data-i18n="footer.contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 VoiceGold. All rights reserved.</span>
+      <a href="mailto:wugi88@gmail.com" class="footer-email">wugi88@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Screenshot preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="Screenshot preview" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
