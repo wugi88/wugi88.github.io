@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://wugi88.github.io/timegold/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wugi88.github.io/timegold/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wugi88.github.io/timegold/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wugi88.github.io/timegold/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://wugi88.github.io/timegold/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wugi88.github.io/timegold/?lang=zh-Hant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wugi88.github.io/timegold/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
     <loc>https://wugi88.github.io/voicegold/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wugi88.github.io/voicegold/?lang=en" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://wugi88.github.io/voicegold/?lang=ko" />

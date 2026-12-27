@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TimeGold — Turn Focus Into Guilt-Free Rewards for iPhone, iPad &amp; Mac</title>
+  <meta
+    name="description"
+    content="Turn daily focus into spendable TimeGold. Pomodoro, Goal &amp; Stopwatch timers with custom activity multipliers, guilt-free self-chosen rewards, heatmap streaks, QR &amp; AirDrop transfer, and private iCloud Sync across iPhone, iPhone Duo, iPad, and Mac."
+  />
+  <meta name="theme-color" content="#050b0a" />
+  <meta name="apple-itunes-app" content="app-id=6835113095" />
+
+  <link rel="canonical" href="https://wugi88.github.io/timegold/" />
+  <link rel="alternate" hreflang="en" href="https://wugi88.github.io/timegold/?lang=en" />
+  <link rel="alternate" hreflang="ko" href="https://wugi88.github.io/timegold/?lang=ko" />
+  <link rel="alternate" hreflang="ja" href="https://wugi88.github.io/timegold/?lang=ja" />
+  <link rel="alternate" hreflang="de" href="https://wugi88.github.io/timegold/?lang=de" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://wugi88.github.io/timegold/?lang=zh-Hant" />
+  <link rel="alternate" hreflang="x-default" href="https://wugi88.github.io/timegold/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TimeGold" />
+  <meta property="og:url" content="https://wugi88.github.io/timegold/" />
+  <meta property="og:title" content="TimeGold — Turn Focus Into Guilt-Free Rewards." />
+  <meta
+    property="og:description"
+    content="Pomodoro, Goal &amp; Stopwatch focus timer with custom activity multipliers, self-chosen reward bank, heatmap streaks, QR &amp; AirDrop sharing, and iCloud Sync on iPhone, iPhone Duo, iPad &amp; Mac."
+  />
+  <meta property="og:image" content="https://wugi88.github.io/timegold/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TimeGold — Focus Timer &amp; Reward Bank" />
+  <meta
+    name="twitter:description"
+    content="Bank your focused hours with custom multipliers and redeem them for guilt-free rewards. Native on iPhone, iPhone Duo, iPad &amp; Mac."
+  />
+  <meta name="twitter:image" content="https://wugi88.github.io/timegold/assets/og-image.jpg" />
+
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "TimeGold",
+      "operatingSystem": "iOS, iPadOS, macOS",
+      "applicationCategory": "ProductivityApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "url": "https://wugi88.github.io/timegold/",
+      "image": "https://wugi88.github.io/timegold/assets/og-image.jpg",
+      "screenshot": "https://wugi88.github.io/timegold/assets/mac/en_timer.webp",
+      "downloadUrl": "https://apps.apple.com/app/id6835113095",
+      "description": "Focus timer and self-driven reward bank with Pomodoro, Goal &amp; Stopwatch modes, activity multipliers, Zen Focus Mode, heatmap analytics, QR &amp; AirDrop session sharing, and iCloud Sync."
+    }
+  </script>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-gold"></div>
+    <div class="orb orb-emerald"></div>
+    <div class="orb orb-cyan"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="TimeGold Home">
+        <img src="./assets/icon.webp" alt="TimeGold App Icon" class="brand-icon" width="36" height="36" />
+        <span class="brand-name">TimeGold</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#showcase" data-i18n="nav.showcase">Gallery</a>
+        <a href="#why" data-i18n="nav.why">Why TimeGold</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="zh-Hant">繁中</button>
+        </div>
+
+        <a
+          href="https://apps.apple.com/app/id6835113095"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-sm nav-cta"
+          data-i18n="nav.download"
+        >Download</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#showcase" data-i18n="nav.showcase">Gallery</a>
+      <a href="#why" data-i18n="nav.why">Why TimeGold</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <div class="mobile-lang-row">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+        <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+        <button type="button" class="lang-btn" data-lang="de">DE</button>
+        <button type="button" class="lang-btn" data-lang="zh-Hant">繁中</button>
+      </div>
+      <a
+        href="https://apps.apple.com/app/id6835113095"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-gold btn-full"
+        data-i18n="hero.ctaPrimary"
+      >Download on the App Store</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">iPhone · iPhone Duo · iPad · Mac</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLine1">Turn Focus</span>
+            <span class="text-gold-gradient" data-i18n="hero.titleLine2">Into TimeGold.</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Focus with Pomodoro, Goal, or Stopwatch modes, earn TimeGold with custom activity multipliers, and redeem your balance for guilt-free rewards — synced privately across every Apple device.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://apps.apple.com/app/id6835113095"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold btn-lg appstore-btn"
+            >
+              <svg class="apple-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.66-.8 1.11-1.91.99-3.02-.95.04-2.11.64-2.79 1.44-.61.7-1.15 1.84-1.01 2.93 1.07.08 2.16-.54 2.81-1.35z" />
+              </svg>
+              <span data-i18n="hero.ctaPrimary">Download on the App Store</span>
+            </a>
+
+            <a href="#showcase" class="btn btn-glass btn-lg" data-i18n="hero.ctaSecondary">
+              See It in Action
+            </a>
+          </div>
+
+          <ul class="trust-strip" aria-label="Key highlights">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M10 6v4.2l2.8 1.8"/></svg>
+              <span data-i18n="hero.trust1">No Account Required</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 13.5a3.5 3.5 0 0 1-.4-6.98A4.8 4.8 0 0 1 14 5.5a3.5 3.5 0 0 1 .5 6.96"/><path d="M7.5 13.5h5"/></svg>
+              <span data-i18n="hero.trust2">Private iCloud Sync</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="4" width="11" height="8.5" rx="1.6"/><rect x="13" y="7" width="4.5" height="8.5" rx="1.2"/></svg>
+              <span data-i18n="hero.trust3">iPhone · Duo · iPad · Mac</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M2.8 10h14.4M10 2.8c2 2 2.8 4.5 2.8 7.2S12 15.2 10 17.2C8 15.2 7.2 12.7 7.2 10S8 4.8 10 2.8z"/></svg>
+              <span data-i18n="hero.trust4">EN · KO · JA · DE · 繁中</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Dual-Device Hero Stage -->
+        <div class="hero-stage reveal">
+          <div class="stage-glow" aria-hidden="true"></div>
+
+          <figure class="hero-mac-frame">
+            <img
+              id="heroMacImg"
+              src="./assets/mac/en_timer.webp"
+              alt="TimeGold for Mac focus timer and sidebar dashboard"
+              class="hero-mac-img clickable-zoom"
+              loading="eager"
+              decoding="async"
+            />
+          </figure>
+
+          <figure class="hero-iphone-frame">
+            <div class="iphone-bezel">
+              <div class="iphone-island" aria-hidden="true"></div>
+              <img
+                id="heroIphoneImg"
+                src="./assets/hero/en_iphone.webp"
+                alt="TimeGold for iPhone focus timer dial"
+                class="hero-iphone-img clickable-zoom"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="features.kicker">MOTIVATION THAT ACTUALLY STICKS</span>
+          <h2 class="section-title" data-i18n="features.title">Every focused minute becomes a reward you earned</h2>
+          <p class="section-desc" data-i18n="features.desc">
+            Designed natively for Apple platforms so building daily discipline feels calm, rewarding, and effortless across every screen.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-4 reveal">
+            <div class="card-icon icon-emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 3h6"/></svg>
+            </div>
+            <h3 data-i18n="features.f1Title">3 Flexible Timer Modes &amp; Multipliers</h3>
+            <p data-i18n="features.f1Desc">
+              Switch between Pomodoro, Goal Countdown, and Stopwatch in one tap. Assign custom multipliers to each activity — like Study ×1.0, Chores ×1.2, or Exercise ×0.8 — so harder tasks earn more TimeGold.
+            </p>
+            <div class="chip-row">
+              <span class="chip" data-i18n="features.f1Chip1">Pomodoro · Goal · Stopwatch</span>
+              <span class="chip" data-i18n="features.f1Chip2">Custom Multipliers</span>
+              <span class="chip" data-i18n="features.f1Chip3">Mid-Session Switching</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-2 reveal">
+            <div class="card-icon icon-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 1 1 2.5-2.5V8M16.5 8a2.5 2.5 0 1 0-2.5-2.5V8"/></svg>
+            </div>
+            <h3 data-i18n="features.f2Title">Guilt-Free Reward Bank</h3>
+            <p data-i18n="features.f2Desc">
+              Create your own rewards — snacks, game time, movies, or self-care — and redeem earned TimeGold anytime with celebratory coupons and full redemption history.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-2 reveal">
+            <div class="card-icon icon-violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3 data-i18n="features.f3Title">Immersive Zen Focus Mode</h3>
+            <p data-i18n="features.f3Desc">
+              Automatically enter distraction-free full-screen focus with minimal, matte theme, or custom photo backdrops — paired with rich synthesized stereo completion chimes.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-4 reveal">
+            <div class="card-icon icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h2v2H8zM12 14h2v2h-2zM16 14h2v2h-2z"/></svg>
+            </div>
+            <h3 data-i18n="features.f4Title">Heatmap Streaks, Analytics &amp; QR Transfer</h3>
+            <p data-i18n="features.f4Desc">
+              Visualize daily goals, 30-day trends, activity ratios, and milestone badges. Want to share focus records across devices? Transfer sessions directly via serverless QR code or AirDrop with duplicate protection.
+            </p>
+            <div class="chip-row">
+              <span class="chip" data-i18n="features.f4Chip1">Focus Heatmap</span>
+              <span class="chip" data-i18n="features.f4Chip2">Milestone Badges</span>
+              <span class="chip" data-i18n="features.f4Chip3">QR &amp; AirDrop Transfer</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-3 reveal">
+            <div class="card-icon icon-emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6M9 14v4"/><rect x="16" y="8" width="6" height="11" rx="1.5"/></svg>
+            </div>
+            <h3 data-i18n="features.f5Title">Built for Mac, iPhone Duo &amp; iPad</h3>
+            <p data-i18n="features.f5Desc">
+              Native macOS sidebar, Menu Bar live pie timer, always-on-top Liquid Glass Mini Timer, keyboard shortcuts, and adaptive wide layouts for unfolded iPhone Duo and iPad.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-3 reveal">
+            <div class="card-icon icon-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6v-5a6 6 0 1 0-12 0v5l-2 2v1h16v-1l-2-2z"/></svg>
+            </div>
+            <h3 data-i18n="features.f6Title">Live Activities, Widgets &amp; Clock-Grade Alarms</h3>
+            <p data-i18n="features.f6Desc">
+              Track active sessions on the Lock Screen and Dynamic Island, glance at daily goal Home Screen widgets, and never miss a break with reliable Clock-grade AlarmKit alerts.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Showcase Gallery (Mac / iPhone / iPhone Duo / iPad) -->
+    <section class="section showcase-section" id="showcase">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="showcase.kicker">APPLE ECOSYSTEM EXPERIENCE</span>
+          <h2 class="section-title" data-i18n="showcase.title">Tailored for Mac, iPhone, iPhone Duo, and iPad</h2>
+          <p class="section-desc" data-i18n="showcase.desc">
+            Explore real screenshots in your selected language. Click any screen to inspect full resolution.
+          </p>
+        </div>
+
+        <!-- Device Switcher -->
+        <div class="device-switcher-wrap reveal">
+          <div class="device-switcher" role="tablist" aria-label="Choose device gallery">
+            <button type="button" class="device-tab active" role="tab" aria-selected="true" data-device="mac">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="3.5" width="15" height="10" rx="1.6"/><path d="M1 16h18"/></svg>
+              <span>Mac</span>
+            </button>
+            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device="iphone">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5.5" y="2" width="9" height="16" rx="2"/><path d="M9 15.2h2"/></svg>
+              <span>iPhone</span>
+            </button>
+            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device="duo">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="3" width="15" height="14" rx="2"/><path d="M10 3v14" stroke-dasharray="2 2"/></svg>
+              <span>iPhone Duo</span>
+            </button>
+            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device="ipad">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="2.2" width="13" height="15.6" rx="1.8"/><path d="M9.2 15.5h1.6"/></svg>
+              <span>iPad</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mac Showcase Panel -->
+        <div class="showcase-panel active" id="panel-mac" role="tabpanel">
+          <div class="mac-feature-tabs" role="tablist" aria-label="Mac screens">
+            <button type="button" class="mac-tab active" data-mac-key="timer" data-i18n="showcase.macTab1">Focus Timer</button>
+            <button type="button" class="mac-tab" data-mac-key="calendar" data-i18n="showcase.macTab2">Calendar &amp; Heatmap</button>
+            <button type="button" class="mac-tab" data-mac-key="rewards" data-i18n="showcase.macTab3">Reward Store</button>
+            <button type="button" class="mac-tab" data-mac-key="analytics" data-i18n="showcase.macTab4">Analytics</button>
+            <button type="button" class="mac-tab" data-mac-key="dark_focus" data-i18n="showcase.macTab5">Dark Focus &amp; Mini Timer</button>
+          </div>
+
+          <div class="mac-stage-card reveal">
+            <div class="mac-stage-caption">
+              <h3 id="macCaptionTitle"></h3>
+              <p id="macCaptionDesc"></p>
+            </div>
+            <div class="mac-stage-frame">
+              <img
+                id="macShowcaseImg"
+                src="./assets/mac/en_timer.webp"
+                alt="TimeGold for Mac screenshot"
+                class="mac-showcase-img clickable-zoom"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- iPhone 6-Pack Panel -->
+        <div class="showcase-panel" id="panel-iphone" role="tabpanel" hidden>
+          <div class="cards-grid cards-grid-iphone" id="iphoneGallery"></div>
+        </div>
+
+        <!-- iPhone Duo 6-Pack Panel -->
+        <div class="showcase-panel" id="panel-duo" role="tabpanel" hidden>
+          <div class="cards-grid cards-grid-duo" id="duoGallery"></div>
+        </div>
+
+        <!-- iPad 6-Pack Panel -->
+        <div class="showcase-panel" id="panel-ipad" role="tabpanel" hidden>
+          <div class="cards-grid cards-grid-ipad" id="ipadGallery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why TimeGold / Privacy & Architecture -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="why.kicker">PRIVACY &amp; POSITIVE HABITS</span>
+          <h2 class="section-title" data-i18n="why.title">Motivation without guilt, tracking, or subscriptions.</h2>
+          <p class="section-desc" data-i18n="why.desc">
+            Most habit and timer apps lock basic charts behind recurring monthly fees and store your daily routine on third-party servers. TimeGold keeps everything yours.
+          </p>
+        </div>
+
+        <div class="compare-grid reveal">
+          <div class="compare-card compare-voicegold">
+            <div class="compare-header">
+              <img src="./assets/icon.webp" alt="" class="compare-icon" width="32" height="32" />
+              <div>
+                <h3>TimeGold</h3>
+                <span class="compare-sub" data-i18n="why.tgSub">Private · Positive · No Subscription</span>
+              </div>
+            </div>
+            <ul class="compare-list">
+              <li class="pro"><span class="mark">✓</span><span data-i18n="why.tg1">All core features free — Pomodoro, Goal, Stopwatch, Rewards, Calendar &amp; Analytics</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="why.tg2">Zero accounts or external servers — syncs privately via your own Apple iCloud</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="why.tg3">Serverless QR &amp; AirDrop session transfer between any devices</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="why.tg4">6 curated themes, Light/Dark mode, Zen Focus Mode &amp; stereo synth chimes included</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="why.tg5">Native macOS app with Menu Bar &amp; Mini Timer — completely ad-free</span></li>
+              <li class="pro"><span class="mark">✓</span><span data-i18n="why.tg6">Optional one-time $2.99 Remove Ads upgrade with Family Sharing</span></li>
+            </ul>
+          </div>
+
+          <div class="compare-card compare-others">
+            <div class="compare-header">
+              <div class="compare-other-dot" aria-hidden="true">⏱</div>
+              <div>
+                <h3 data-i18n="why.otherTitle">Typical Focus Apps</h3>
+                <span class="compare-sub" data-i18n="why.otherSub">Account-Gated · Monthly Subscriptions</span>
+              </div>
+            </div>
+            <ul class="compare-list">
+              <li class="con"><span class="mark">✕</span><span data-i18n="why.o1">Require account sign-up and store your routine on external servers</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="why.o2">Lock basic analytics, themes, or iCloud sync behind $5–$10/month paywalls</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="why.o3">Punish missed sessions instead of rewarding real effort</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="why.o4">No native macOS companion or awkward stretched mobile UI on tablets</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="why.o5">No easy offline way to share focus time across devices</span></li>
+              <li class="con"><span class="mark">✕</span><span data-i18n="why.o6">Recurring subscription fatigue for a simple daily timer</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="pricing.kicker">SIMPLE, HONEST PRICING</span>
+          <h2 class="section-title" data-i18n="pricing.title">Free to focus. One-time option to go ad-free.</h2>
+          <p class="section-desc" data-i18n="pricing.desc">
+            Every timer mode, theme, chart, widget, and Mac feature is unlocked from day one. Love TimeGold? Remove mobile banner ads forever with a single small purchase.
+          </p>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <!-- Free Tier -->
+          <article class="price-card">
+            <div class="price-top">
+              <span class="plan-label" data-i18n="pricing.freeName">TimeGold Free</span>
+              <div class="price-value">
+                <span class="price-amount" data-i18n="pricing.freePrice">$0</span>
+                <span class="price-unit" data-i18n="pricing.freeUnit">All features unlocked · No sign-up</span>
+              </div>
+              <p class="price-note" data-i18n="pricing.freeDesc">
+                Full productivity suite across iPhone, iPhone Duo, iPad, and Mac.
+              </p>
+            </div>
+            <ul class="plan-features">
+              <li><span>✓</span><span data-i18n="pricing.freeF1">Unlimited Pomodoro, Goal &amp; Stopwatch sessions + custom multipliers</span></li>
+              <li><span>✓</span><span data-i18n="pricing.freeF2">Full Reward Store, Calendar Heatmap, 30-Day Analytics &amp; Milestone Badges</span></li>
+              <li><span>✓</span><span data-i18n="pricing.freeF3">6 themes, Zen Focus Mode, Widgets, Live Activities &amp; QR Transfer</span></li>
+              <li><span>✓</span><span data-i18n="pricing.freeF4">Private iCloud Sync + native macOS app (100% ad-free on Mac)</span></li>
+            </ul>
+            <a
+              href="https://apps.apple.com/app/id6835113095"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass btn-full"
+              data-i18n="pricing.freeCta"
+            >Download Free on App Store</a>
+          </article>
+
+          <!-- Ad-Free Lifetime Tier -->
+          <article class="price-card price-card-pro">
+            <div class="pro-badge" data-i18n="pricing.proBadge">ONE-TIME LIFETIME · FAMILY SHARING</div>
+            <div class="price-top">
+              <span class="plan-label" data-i18n="pricing.proName">Remove Ads Forever</span>
+              <div class="price-value">
+                <span class="price-amount text-gold-gradient" data-i18n="pricing.proPrice">$2.99</span>
+                <span class="price-unit" data-i18n="pricing.proUnit">One-time purchase · No subscription</span>
+              </div>
+              <p class="price-note" data-i18n="pricing.proDesc">
+                A distraction-free experience for you and your whole family, forever.
+              </p>
+            </div>
+            <ul class="plan-features">
+              <li><span>✓</span><span data-i18n="pricing.proF1">Permanently removes all banner ads on iPhone, iPhone Duo &amp; iPad</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF2">Even cleaner bottom canvas across Timer, Calendar, Rewards &amp; Analytics</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF3">Apple Family Sharing enabled — one purchase covers your family group</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF4">Restore anytime on any new Apple device with your Apple Account</span></li>
+              <li><span>✓</span><span data-i18n="pricing.proF5">Directly supports indie development &amp; future TimeGold updates</span></li>
+            </ul>
+            <a
+              href="https://apps.apple.com/app/id6835113095"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold btn-full"
+              data-i18n="pricing.proCta"
+            >Get TimeGold on App Store</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head reveal">
+          <span class="section-kicker">FAQ</span>
+          <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">How does the TimeGold activity multiplier work?</summary>
+            <p data-i18n="faq.a1">
+              Every activity can have its own earning rate — for example, Study at ×1.0, Chores at ×1.2, or Exercise at ×0.8. When you focus for 25 minutes on Chores (×1.2), you automatically bank +30 minutes of spendable TimeGold toward your personal rewards.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">How does QR &amp; AirDrop Session Transfer work?</summary>
+            <p data-i18n="faq.a2">
+              From the Calendar tab, tap Send to select one or more focus sessions and generate an instant QR code or AirDrop link. When anyone scans the QR code or opens the link, TimeGold opens directly and adds the shared time to their Time Bank — completely serverless with built-in duplicate-claim protection.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">Does TimeGold sync across iPhone, iPad, and Mac?</summary>
+            <p data-i18n="faq.a3">
+              Yes! TimeGold automatically syncs your activities, focus logs, rewards, themes, and daily goals through your private Apple iCloud account. No separate account sign-up is ever required.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">Are all features available for free, or is there a subscription?</summary>
+            <p data-i18n="faq.a4">
+              There is zero subscription. Every feature — Pomodoro, Goal, Stopwatch, Zen Focus Mode, all 6 themes, Heatmap Analytics, Widgets, Live Activities, QR Transfer, and the native macOS app — is free to use. You can optionally remove banner ads on iOS/iPadOS forever with a one-time $2.99 purchase (Family Sharing included).
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q5">What makes the Mac and iPhone Duo versions special?</summary>
+            <p data-i18n="faq.a5">
+              TimeGold for Mac is built natively for macOS with a full sidebar dashboard, live Menu Bar pie timer, always-on-top Liquid Glass Mini Timer, and keyboard shortcuts. On iPhone Duo and iPad, TimeGold adapts seamlessly to wide and unfolded displays with comfortable multi-column layouts.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q6">Which languages does TimeGold support?</summary>
+            <p data-i18n="faq.a6">
+              TimeGold is fully localized in 5 languages: English, Korean (한국어), Japanese (日本語), German (Deutsch), and Traditional Chinese (繁體中文).
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-box reveal">
+          <img src="./assets/icon.webp" alt="TimeGold Icon" class="cta-icon" width="76" height="76" />
+          <h2 data-i18n="bottomCta.title">Turn every focused minute into guilt-free gold.</h2>
+          <p data-i18n="bottomCta.desc">
+            Download TimeGold free on iPhone, iPhone Duo, iPad, and Mac. No account, no subscription — just calm, rewarding focus.
+          </p>
+          <a
+            href="https://apps.apple.com/app/id6835113095"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gold btn-lg appstore-btn"
+          >
+            <svg class="apple-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.66-.8 1.11-1.91.99-3.02-.95.04-2.11.64-2.79 1.44-.61.7-1.15 1.84-1.01 2.93 1.07.08 2.16-.54 2.81-1.35z" />
+            </svg>
+            <span data-i18n="hero.ctaPrimary">Download on the App Store</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="./assets/icon.webp" alt="TimeGold" class="brand-icon" width="28" height="28" />
+          <span class="brand-name">TimeGold</span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          Focus Timer &amp; Guilt-Free Reward Bank for iPhone, iPhone Duo, iPad &amp; Mac.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a
+          href="https://apps.apple.com/app/id6835113095"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.appStore"
+        >App Store</a>
+        <a
+          id="supportLink"
+          href="https://bronzed-leotard-c66.notion.site/TimeGold-Support-FAQ-435d1363d57280a681a1e7f7a4d09652"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.support"
+        >Support</a>
+        <a
+          id="privacyLink"
+          href="https://bronzed-leotard-c66.notion.site/TimeGold-Privacy-Policy-435d1363d57280f6b900fee570fabce5"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.privacy"
+        >Privacy Policy</a>
+        <a
+          href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footer.eula"
+        >Terms (EULA)</a>
+        <a href="../voicegold/" data-i18n="footer.sibling">VoiceGold</a>
+        <a href="mailto:wugi88@gmail.com" data-i18n="footer.contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 TimeGold. All rights reserved.</span>
+      <a href="mailto:wugi88@gmail.com" class="footer-email">wugi88@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Screenshot preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="Screenshot preview" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
