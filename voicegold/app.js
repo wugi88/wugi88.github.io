@@ -72,7 +72,7 @@
           "Record Zoom, Google Meet, Microsoft Teams, or online lectures directly on your Mac — no awkward meeting bots required. Everything syncs privately via your own iCloud.",
         f6Title: "Instant Capture & Markdown Export",
         f6Desc:
-          "Start recording in 1 second via Action Button, Siri, Shortcuts, Widgets, or Live Activities. Import from Voice Memos or export clean Markdown straight to Notion & Obsidian.",
+          "Start recording in 1 second via Action Button, Siri, Shortcuts, Widgets, or Live Activities. Send audio or video straight from the Share Sheet & Voice Memos, or export clean Markdown to Notion & Obsidian.",
       },
       showcase: {
         kicker: "APPLE ECOSYSTEM EXPERIENCE",
@@ -238,7 +238,7 @@
           "Zoom, Google Meet, Microsoft Teams 같은 온라인 회의를 봇 입장 없이 Mac에서 깔끔하게 직접 녹음하세요. 내 개인 iCloud로 iPhone·iPad와 안전하게 자동 동기화됩니다.",
         f6Title: "1초 빠른 녹음 & Markdown 원클릭 내보내기",
         f6Desc:
-          "동작 버튼, Siri, 단축어, 위젯, 실시간 현황(Live Activity)으로 즉시 녹음을 시작하고, Apple 음성 메모 불러오기 및 Notion·Obsidian Markdown 내보내기를 지원합니다.",
+          "동작 버튼, Siri, 단축어, 위젯, 실시간 현황(Live Activity)으로 즉시 녹음을 시작하고, iOS 공유 시트·Apple 음성 메모에서 바로 보내기 및 Notion·Obsidian Markdown 내보내기를 지원합니다.",
       },
       showcase: {
         kicker: "APPLE 생태계 완벽 지원",
@@ -404,7 +404,7 @@
           "Zoom・Google Meet・Microsoft Teamsなどのオンライン会議を、ボット参加なしでMacから直接録音。個人のiCloud経由でiPhone・iPadとも自動同期されます。",
         f6Title: "1秒録音開始 ＆ Markdown書き出し",
         f6Desc:
-          "アクションボタン・Siri・ショートカット・ウィジェット・ライブアクティビティから即録音。ボイスメモ読み込みやNotion・Obsidian向けMarkdown書き出しにも対応。",
+          "アクションボタン・Siri・ショートカット・ウィジェット・ライブアクティビティから即録音。iOS共有シートやボイスメモからの直接取り込み、Notion・Obsidian向けMarkdown書き出しにも対応。",
       },
       showcase: {
         kicker: "APPLEエコシステムでシームレスに",
@@ -569,7 +569,7 @@
           "Zeichne Zoom, Google Meet, Microsoft Teams oder Online-Vorlesungen direkt auf dem Mac auf – ganz ohne störende Meeting-Bots. Synchronisation erfolgt privat über deine eigene iCloud.",
         f6Title: "Sofortstart & Markdown-Export",
         f6Desc:
-          "Starte Aufnahmen in 1 Sekunde per Action Button, Siri, Kurzbefehlen, Widgets oder Live-Aktivitäten. Importiere aus Sprachmemos oder exportiere sauberes Markdown direkt nach Notion & Obsidian.",
+          "Starte Aufnahmen in 1 Sekunde per Action Button, Siri, Kurzbefehlen, Widgets oder Live-Aktivitäten. Sende Audio & Video direkt über das Teilen-Menü oder Sprachmemos und exportiere sauberes Markdown nach Notion & Obsidian.",
       },
       showcase: {
         kicker: "APPLE-ÖKOSYSTEM-ERLEBNIS",
