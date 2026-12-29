@@ -1036,7 +1036,8 @@
   let heroVideoInView = true;
 
   function heroDemoSrcForLang(lang) {
-    return lang === "ko" ? "./assets/hero/ko_demo.mp4" : "./assets/hero/en_demo.mp4";
+    const safeLang = SUPPORTED_LANGS.includes(lang) ? lang : "en";
+    return `./assets/hero/${safeLang}_demo.mp4`;
   }
 
   function syncHeroToggleUI(isPlaying) {
