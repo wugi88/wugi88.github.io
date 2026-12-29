@@ -567,10 +567,52 @@ button {
   z-index: 3;
 }
 
-.hero-iphone-img {
+.hero-iphone-img,
+.hero-iphone-video {
+  display: block;
   width: 100%;
+  aspect-ratio: 540 / 1174;
+  object-fit: cover;
   border-radius: 28px;
-  background: #fff;
+  background: #0a0c10;
+}
+
+.hero-video-toggle {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 4;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(10, 12, 18, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: rgba(255, 255, 255, 0.92);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.hero-video-toggle:hover,
+.hero-video-toggle:focus-visible {
+  opacity: 1;
+  transform: scale(1.06);
+  background: rgba(16, 20, 30, 0.9);
+}
+
+.hero-video-toggle svg {
+  width: 12px;
+  height: 12px;
+}
+
+.hero-video-toggle svg[hidden] {
+  display: none;
 }
 
 .clickable-zoom {
@@ -1215,12 +1257,20 @@ button {
   gap: 14px;
 }
 
-.lightbox-figure img {
+.lightbox-figure img,
+.lightbox-figure video {
   max-width: 100%;
   max-height: calc(88vh - 46px);
-  border-radius: 16px;
+  border-radius: 22px;
   box-shadow: 0 30px 90px rgba(0, 0, 0, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #0a0c10;
+}
+
+.lightbox-figure img[hidden],
+.lightbox-figure video[hidden],
+.lightbox-nav[hidden] {
+  display: none;
 }
 
 .lightbox-figure figcaption {

@@ -231,14 +231,35 @@
           <figure class="hero-iphone-frame">
             <div class="iphone-bezel">
               <div class="iphone-island" aria-hidden="true"></div>
-              <img
-                id="heroIphoneImg"
-                src="./assets/hero/en_iphone.webp"
-                alt="TimeGold for iPhone focus timer dial"
-                class="hero-iphone-img clickable-zoom"
-                loading="eager"
-                decoding="async"
-              />
+              <video
+                id="heroIphoneVideo"
+                class="hero-iphone-video clickable-zoom"
+                src="./assets/hero/en_demo.mp4"
+                data-demo-src="./assets/hero/en_demo.mp4"
+                poster="./assets/hero/en_iphone.webp"
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="metadata"
+                aria-label="TimeGold for iPhone interactive demo: focus timer, reward coupon, calendar heatmap, and analytics"
+              ></video>
+              <button
+                type="button"
+                id="heroVideoToggle"
+                class="hero-video-toggle"
+                aria-label="Pause demo video"
+                aria-pressed="false"
+                title="Play / Pause"
+              >
+                <svg class="icon-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <rect x="3.5" y="2.5" width="3.2" height="11" rx="1"/>
+                  <rect x="9.3" y="2.5" width="3.2" height="11" rx="1"/>
+                </svg>
+                <svg class="icon-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden>
+                  <path d="M4.2 2.6a.7.7 0 0 1 1.05-.6l8 5.4a.7.7 0 0 1 0 1.2l-8 5.4a.7.7 0 0 1-1.05-.6V2.6z"/>
+                </svg>
+              </button>
             </div>
           </figure>
         </div>
@@ -666,6 +687,7 @@
     <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">‹</button>
     <figure class="lightbox-figure">
       <img id="lightboxImg" src="" alt="Screenshot preview" />
+      <video id="lightboxVideo" controls loop muted playsinline hidden></video>
       <figcaption id="lightboxCaption"></figcaption>
     </figure>
     <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">›</button>

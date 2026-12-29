@@ -996,9 +996,8 @@
 
     // Update hero dual-device assets
     const heroMac = document.getElementById("heroMacImg");
-    const heroIphone = document.getElementById("heroIphoneImg");
     if (heroMac) heroMac.src = `./assets/mac/${lang}_timer.webp`;
-    if (heroIphone) heroIphone.src = `./assets/hero/${lang}_iphone.webp`;
+    updateHeroDemoVideo(lang);
 
     updateMacShowcase();
     buildDeviceGrid("iphoneGallery", "iphone");
@@ -1028,18 +1027,128 @@
     });
   }
 
-  // Lightbox
+  // Hero Live Demo Video
+  const heroVideo = document.getElementById("heroIphoneVideo");
+  const heroVideoToggle = document.getElementById("heroVideoToggle");
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let heroVideoUserPaused = prefersReducedMotion;
+  let heroVideoInView = true;
+
+  function heroDemoSrcForLang(lang) {
+    return lang === "ko" ? "./assets/hero/ko_demo.mp4" : "./assets/hero/en_demo.mp4";
+  }
+
+  function syncHeroToggleUI(isPlaying) {
+    if (!heroVideoToggle) return;
+    const pauseIcon = heroVideoToggle.querySelector(".icon-pause");
+    const playIcon = heroVideoToggle.querySelector(".icon-play");
+    if (pauseIcon) pauseIcon.hidden = !isPlaying;
+    if (playIcon) playIcon.hidden = isPlaying;
+    heroVideoToggle.setAttribute("aria-pressed", String(!isPlaying));
+    heroVideoToggle.setAttribute("aria-label", isPlaying ? "Pause demo video" : "Play demo video");
+  }
+
+  function tryPlayHeroVideo() {
+    if (!heroVideo || heroVideoUserPaused || !heroVideoInView) return;
+    const p = heroVideo.play();
+    if (p && typeof p.catch === "function") {
+      p.then(() => syncHeroToggleUI(true)).catch(() => syncHeroToggleUI(false));
+    } else {
+      syncHeroToggleUI(!heroVideo.paused);
+    }
+  }
+
+  function updateHeroDemoVideo(lang) {
+    if (!heroVideo) return;
+    heroVideo.poster = `./assets/hero/${lang}_iphone.webp`;
+    const nextSrc = heroDemoSrcForLang(lang);
+    if (heroVideo.dataset.demoSrc !== nextSrc) {
+      heroVideo.dataset.demoSrc = nextSrc;
+      heroVideo.src = nextSrc;
+      heroVideo.load();
+    }
+    if (heroVideoUserPaused) {
+      heroVideo.pause();
+      syncHeroToggleUI(false);
+    } else {
+      tryPlayHeroVideo();
+    }
+  }
+
+  if (heroVideo) {
+    heroVideo.addEventListener("play", () => syncHeroToggleUI(true));
+    heroVideo.addEventListener("pause", () => syncHeroToggleUI(false));
+    if (prefersReducedMotion) {
+      heroVideo.autoplay = false;
+      heroVideo.pause();
+      syncHeroToggleUI(false);
+    }
+    if ("IntersectionObserver" in window) {
+      const heroIO = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            heroVideoInView = entry.isIntersecting;
+            if (heroVideoInView) {
+              tryPlayHeroVideo();
+            } else if (!heroVideo.paused) {
+              heroVideo.pause();
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+      heroIO.observe(heroVideo);
+    }
+  }
+
+  heroVideoToggle?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (!heroVideo) return;
+    if (heroVideo.paused) {
+      heroVideoUserPaused = false;
+      tryPlayHeroVideo();
+    } else {
+      heroVideoUserPaused = true;
+      heroVideo.pause();
+      syncHeroToggleUI(false);
+    }
+  });
+
+  // Lightbox (supports both images and demo video)
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxVideo = document.getElementById("lightboxVideo");
   const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxPrev = document.getElementById("lightboxPrev");
+  const lightboxNext = document.getElementById("lightboxNext");
 
   function renderLightbox() {
     if (!lightboxItems.length) return;
     const item = lightboxItems[lightboxIndex];
+    const isVideo = item.type === "video";
     if (lightboxImg) {
-      lightboxImg.src = item.src;
-      lightboxImg.alt = item.caption;
+      lightboxImg.hidden = isVideo;
+      if (!isVideo) {
+        lightboxImg.src = item.src;
+        lightboxImg.alt = item.caption;
+      }
     }
+    if (lightboxVideo) {
+      lightboxVideo.hidden = !isVideo;
+      if (isVideo) {
+        lightboxVideo.poster = item.poster || "";
+        lightboxVideo.src = item.src;
+        lightboxVideo.currentTime = item.startTime || 0;
+        const p = lightboxVideo.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+      } else {
+        lightboxVideo.pause();
+        lightboxVideo.removeAttribute("src");
+      }
+    }
+    if (lightboxPrev) lightboxPrev.hidden = lightboxItems.length <= 1;
+    if (lightboxNext) lightboxNext.hidden = lightboxItems.length <= 1;
     if (lightboxCaption) lightboxCaption.textContent = item.caption;
   }
 
@@ -1054,10 +1163,15 @@
   }
 
   function closeLightbox() {
+    if (lightboxVideo) {
+      lightboxVideo.pause();
+      lightboxVideo.removeAttribute("src");
+    }
     if (lightbox) {
       lightbox.hidden = true;
       document.body.style.overflow = "";
     }
+    tryPlayHeroVideo();
   }
 
   function stepLightbox(delta) {
@@ -1103,9 +1217,22 @@
     openLightbox([{ src: `./assets/mac/${currentLang}_timer.webp`, caption: dict.showcase.macCaptions.timer.title }], 0);
   });
 
-  document.getElementById("heroIphoneImg")?.addEventListener("click", () => {
+  document.getElementById("heroIphoneVideo")?.addEventListener("click", () => {
     const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
-    openLightbox([{ src: `./assets/iphone/${currentLang}_01.webp`, caption: dict.showcase.mobileCaptions[0] }], 0);
+    const startTime = heroVideo ? heroVideo.currentTime : 0;
+    if (heroVideo && !heroVideo.paused) heroVideo.pause();
+    openLightbox(
+      [
+        {
+          type: "video",
+          src: heroDemoSrcForLang(currentLang),
+          poster: `./assets/hero/${currentLang}_iphone.webp`,
+          startTime,
+          caption: dict.showcase.mobileCaptions[0],
+        },
+      ],
+      0
+    );
   });
 
   document.getElementById("lightboxClose")?.addEventListener("click", closeLightbox);
