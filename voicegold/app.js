@@ -24,6 +24,7 @@
       metaDesc:
         "Record privately with zero cloud uploads. 100% on-device AI transcription, speaker separation, smart summaries, and offline memory chat. Pay once, own forever.",
       nav: {
+        demo: "Demo",
         features: "Features",
         showcase: "Gallery",
         privacy: "Privacy",
@@ -38,11 +39,27 @@
         subtitle:
           "Instant offline transcription, automatic speaker separation, smart summaries, and private AI memory chat — processed 100% on your Apple device. Zero cloud uploads. No subscription.",
         ctaPrimary: "Download on the App Store",
-        ctaSecondary: "See It in Action",
+        ctaSecondary: "Watch Live Demo",
         trust1: "0 Bytes Sent to Servers",
         trust2: "Pay Once, Own Forever",
         trust3: "iPhone · iPad · Mac",
         trust4: "EN · KO · JA · DE",
+      },
+      demo: {
+        kicker: "LIVE OFFLINE DEMO",
+        title: "See VoiceGold run 100% offline — in under 60 seconds",
+        desc:
+          "Real screen captures of 3-speaker recording, automatic speaker recognition, structured AI summaries, and local Gemma memory chat with 1-tap Apple Calendar & Reminders.",
+        macBadge: "Mac · 100% Offline · 0:53",
+        macTitle: "VoiceGold for Mac",
+        macDesc:
+          "System audio + mic capture, 3-speaker auto labeling, smart meeting summary, and offline AI memory chat.",
+        iosBadge: "iPhone · Airplane Mode ON · 0:58",
+        iosTitle: "VoiceGold for iPhone",
+        iosDesc:
+          "Live recording in Airplane Mode, instant speaker labels, Ask AI with audio citations, and 1-tap Calendar & Reminders.",
+        audioNote:
+          "Tip: Turn sound on to hear the real 3-speaker meeting audio and offline transcription.",
       },
       features: {
         kicker: "BUILT FOR REAL CONVERSATIONS",
@@ -190,6 +207,7 @@
       metaDesc:
         "클라우드 업로드 없이 아이폰·아이패드·맥 안에서 즉시 텍스트 변환, 화자 자동 구분, 맞춤 요약, 오프라인 AI 기억 채팅까지. 구독 피로 없이 1회 결제 평생 소장.",
       nav: {
+        demo: "데모 영상",
         features: "주요 기능",
         showcase: "화면 미리보기",
         privacy: "프라이버시",
@@ -204,11 +222,27 @@
         subtitle:
           "네트워크가 없어도 즉시 텍스트 변환, 화자 자동 구분, 6종 맞춤 요약, 오프라인 AI 기억 채팅까지. 모든 처리를 내 Apple 기기 안에서 끝내는 구독 없는 평생 소장 AI 녹음기.",
         ctaPrimary: "App Store에서 다운로드",
-        ctaSecondary: "실제 화면 보기",
+        ctaSecondary: "실제 데모 보기",
         trust1: "외부 서버 전송 0%",
         trust2: "구독료 0원 · 평생 소장",
         trust3: "iPhone · iPad · Mac 연동",
         trust4: "한 · 영 · 일 · 독 4개 국어",
+      },
+      demo: {
+        kicker: "100% 오프라인 실제 구동 영상",
+        title: "비행기 모드에서도 완벽하게 — 1분 안에 확인하는 실제 동작",
+        desc:
+          "3인 대화 녹음, 자동 화자 인식, 맞춤 AI 요약, 로컬 Gemma 기억 채팅과 1탭 Apple 캘린더·미리 알림 등록까지 실제 Apple 기기에서 구동한 영상입니다.",
+        macBadge: "Mac · 100% 오프라인 · 0:53",
+        macTitle: "VoiceGold for Mac",
+        macDesc:
+          "시스템 오디오·마이크 녹음, 3인 화자 자동 분리, 회의 요약, 오프라인 AI 기억 채팅 전체 흐름.",
+        iosBadge: "iPhone · 비행기 모드 ON · 0:58",
+        iosTitle: "VoiceGold for iPhone",
+        iosDesc:
+          "비행기 모드 실시간 녹음, 이름표 자동 인식, AI 질문 및 1탭 Apple 캘린더·미리 알림 등록.",
+        audioNote:
+          "팁: 소리를 켜시면 실제 3인 영어 회의 음성과 오프라인 변환 과정을 함께 확인하실 수 있습니다.",
       },
       features: {
         kicker: "실제 대화를 위해 설계된 온디바이스 AI",
@@ -356,6 +390,7 @@
       metaDesc:
         "外部サーバー送信なしでiPhone・iPad・Mac完結のオフラインAI文字起こし、自動話者分離、カスタム要約、AI記憶チャット。サブスク不要の買い切りでずっと無制限。",
       nav: {
+        demo: "デモ動画",
         features: "主な機能",
         showcase: "画面プレビュー",
         privacy: "プライバシー",
@@ -370,11 +405,27 @@
         subtitle:
           "オフラインのまま高速文字起こし、自動話者分離、6種類の目的別要約、AI記憶チャットまで。すべての処理をAppleデバイス内で完結する、サブスク不要の買い切りAIレコーダー。",
         ctaPrimary: "App Storeでダウンロード",
-        ctaSecondary: "実際の画面を見る",
+        ctaSecondary: "デモ動画を見る",
         trust1: "外部サーバー送信 0%",
         trust2: "月額課金なし・買い切り",
         trust3: "iPhone · iPad · Mac 対応",
         trust4: "日 · 英 · 韓 · 独 4言語対応",
+      },
+      demo: {
+        kicker: "完全オフライン実機デモ",
+        title: "機内モードでもここまで動く — 60秒でわかる実機デモ",
+        desc:
+          "3人会話の録音、自動話者認識、構造化AI要約、ローカルGemma記憶チャットとワンタップのカレンダー・リマインダー登録まで、Apple実機で撮影したデモ映像です。",
+        macBadge: "Mac · 完全オフライン · 0:53",
+        macTitle: "VoiceGold for Mac",
+        macDesc:
+          "システム音声＋マイク録音、3人の自動話者分離、会議要約、オフラインAI記憶チャットの一連の流れ。",
+        iosBadge: "iPhone · 機内モード ON · 0:58",
+        iosTitle: "VoiceGold for iPhone",
+        iosDesc:
+          "機内モードでのリアルタイム録音、話者名自動認識、AI質問とワンタップのカレンダー・リマインダー登録。",
+        audioNote:
+          "ヒント：音声をオンにすると、実際の3人英語会議の音声とオフライン処理をあわせてご確認いただけます。",
       },
       features: {
         kicker: "リアルな会話のために設計されたローカルAI",
@@ -521,6 +572,7 @@
       metaDesc:
         "Privat aufnehmen ohne Cloud-Upload. VoiceGold bietet 100 % lokale KI-Transkription, automatische Sprechertrennung, smarte Zusammenfassungen und Offline-Gedächtnis-Chat auf iPhone, iPad & Mac. Einmal zahlen, für immer nutzen.",
       nav: {
+        demo: "Demo",
         features: "Funktionen",
         showcase: "Galerie",
         privacy: "Datenschutz",
@@ -535,11 +587,27 @@
         subtitle:
           "Sofortige Offline-Transkription, automatische Sprechertrennung, smarte Zusammenfassungen und privater KI-Gedächtnis-Chat – 100 % lokal auf deinem Apple-Gerät. Ohne Cloud-Upload. Ohne Abo.",
         ctaPrimary: "Im App Store laden",
-        ctaSecondary: "Funktionen ansehen",
+        ctaSecondary: "Live-Demo ansehen",
         trust1: "0 Bytes an Server gesendet",
         trust2: "Einmalkauf, kein Abo",
         trust3: "iPhone · iPad · Mac",
         trust4: "EN · KO · JA · DE",
+      },
+      demo: {
+        kicker: "LIVE-OFFLINE-DEMO",
+        title: "Erlebe VoiceGold 100 % offline — in unter 60 Sekunden",
+        desc:
+          "Echte Bildschirmaufnahmen von 3-Sprecher-Aufnahme, automatischer Sprechererkennung, strukturierten KI-Zusammenfassungen und lokalem Gemma-Chat mit 1-Tipp-Kalender.",
+        macBadge: "Mac · 100 % Offline · 0:53",
+        macTitle: "VoiceGold für Mac",
+        macDesc:
+          "System-Audio- & Mikrofonaufnahme, automatische 3-Sprecher-Erkennung, Meeting-Zusammenfassung & Offline-KI-Chat.",
+        iosBadge: "iPhone · Flugmodus EIN · 0:58",
+        iosTitle: "VoiceGold für iPhone",
+        iosDesc:
+          "Live-Aufnahme im Flugmodus, automatische Sprechernamen, KI-Antworten & 1-Tipp-Kalender.",
+        audioNote:
+          "Tipp: Schalte den Ton ein, um das echte 3-Sprecher-Meeting-Audio mit der Offline-Verarbeitung zu hören.",
       },
       features: {
         kicker: "FÜR ECHTE GESPRÄCHE ENTWICKELT",
@@ -951,6 +1019,18 @@
   } else {
     revealEls.forEach((el) => el.classList.add("is-visible"));
   }
+
+  // Ensure only one demo video plays at a time
+  const demoVideos = document.querySelectorAll(".demo-video");
+  demoVideos.forEach((video) => {
+    video.addEventListener("play", () => {
+      demoVideos.forEach((other) => {
+        if (other !== video && !other.paused) {
+          other.pause();
+        }
+      });
+    });
+  });
 
   // Initialize
   applyLanguage(currentLang, false);

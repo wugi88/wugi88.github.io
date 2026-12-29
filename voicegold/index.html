@@ -94,6 +94,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary">
+        <a href="#demo" data-i18n="nav.demo">Demo</a>
         <a href="#features" data-i18n="nav.features">Features</a>
         <a href="#showcase" data-i18n="nav.showcase">Gallery</a>
         <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
@@ -133,6 +134,7 @@
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-menu" id="mobileMenu" hidden>
       <div class="container mobile-menu-inner">
+        <a href="#demo" class="mobile-link" data-i18n="nav.demo">Demo</a>
         <a href="#features" class="mobile-link" data-i18n="nav.features">Features</a>
         <a href="#showcase" class="mobile-link" data-i18n="nav.showcase">Gallery</a>
         <a href="#privacy" class="mobile-link" data-i18n="nav.privacy">Privacy</a>
@@ -187,8 +189,11 @@
               <span data-i18n="hero.ctaPrimary">Download on the App Store</span>
             </a>
 
-            <a href="#showcase" class="btn btn-glass btn-lg" data-i18n="hero.ctaSecondary">
-              See It in Action
+            <a href="#demo" class="btn btn-glass btn-lg">
+              <svg class="play-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path d="M6.4 4.2a1 1 0 0 1 1.54-.84l8.3 5.8a1 1 0 0 1 0 1.68l-8.3 5.8A1 1 0 0 1 6.4 15.8V4.2z" />
+              </svg>
+              <span data-i18n="hero.ctaSecondary">Watch Live Demo</span>
             </a>
           </div>
 
@@ -241,6 +246,85 @@
             </div>
           </figure>
         </div>
+      </div>
+    </section>
+
+    <!-- Live Offline Demo Videos (Mac + iPhone) -->
+    <section class="section demo-section" id="demo">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="demo.kicker">LIVE OFFLINE DEMO</span>
+          <h2 class="section-title" data-i18n="demo.title">See VoiceGold run 100% offline — in under 60 seconds</h2>
+          <p class="section-desc" data-i18n="demo.desc">
+            Real screen captures of 3-speaker recording, automatic speaker recognition, structured AI summaries, and local Gemma memory chat with 1-tap Apple Calendar &amp; Reminders.
+          </p>
+        </div>
+
+        <div class="demo-grid reveal">
+          <!-- Mac 16:9 Demo Card -->
+          <article class="demo-card demo-card-mac">
+            <div class="demo-card-head">
+              <div class="demo-card-meta">
+                <span class="demo-badge demo-badge-gold">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="10" rx="1.6"/><path d="M1 16h18"/></svg>
+                  <span data-i18n="demo.macBadge">Mac · 100% Offline · 0:53</span>
+                </span>
+                <h3 data-i18n="demo.macTitle">VoiceGold for Mac</h3>
+                <p data-i18n="demo.macDesc">
+                  System audio + mic capture, 3-speaker auto labeling, smart meeting summary, and offline AI memory chat.
+                </p>
+              </div>
+            </div>
+
+            <div class="demo-video-stage demo-video-stage-mac">
+              <video
+                class="demo-video demo-video-mac"
+                controls
+                playsinline
+                preload="metadata"
+                poster="./assets/demo/mac_demo_poster.jpg"
+                aria-label="VoiceGold for Mac offline demo video"
+              >
+                <source src="./assets/demo/mac_demo_en.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </article>
+
+          <!-- iPhone 9:16 Demo Card -->
+          <article class="demo-card demo-card-ios">
+            <div class="demo-card-head">
+              <div class="demo-card-meta">
+                <span class="demo-badge demo-badge-cyan">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5.5" y="2" width="9" height="16" rx="2"/><path d="M9 15.2h2"/></svg>
+                  <span data-i18n="demo.iosBadge">iPhone · Airplane Mode ON · 0:58</span>
+                </span>
+                <h3 data-i18n="demo.iosTitle">VoiceGold for iPhone</h3>
+                <p data-i18n="demo.iosDesc">
+                  Live recording in Airplane Mode, instant speaker labels, Ask AI with audio citations, and 1-tap Calendar &amp; Reminders.
+                </p>
+              </div>
+            </div>
+
+            <div class="demo-video-stage demo-video-stage-ios">
+              <div class="demo-iphone-shell">
+                <video
+                  class="demo-video demo-video-ios"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster="./assets/demo/ios_demo_poster.jpg"
+                  aria-label="VoiceGold for iPhone Airplane Mode offline demo video"
+                >
+                  <source src="./assets/demo/ios_demo_en.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="demo-audio-note reveal" data-i18n="demo.audioNote">
+          Tip: Turn sound on to hear the real 3-speaker meeting audio and offline transcription.
+        </p>
       </div>
     </section>
 
