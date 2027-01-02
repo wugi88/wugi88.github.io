@@ -22,4 +22,14 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://wugi88.github.io/tubegold/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wugi88.github.io/tubegold/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wugi88.github.io/tubegold/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wugi88.github.io/tubegold/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://wugi88.github.io/tubegold/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wugi88.github.io/tubegold/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
 </urlset>
