@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
   "build": 1,
-  "published_at": "2027-01-02T16:44:01Z",
+  "published_at": "2027-01-02T17:17:24Z",
   "minimum_macos": "14.4",
   "download_url": "https://wugi88.github.io/tubegold/downloads/TubeGold-1.0.0.dmg",
-  "sha256": "c4a499f52e350f2edf2572dde27188bd29550b3db0d5e688046c86dd240d982e",
+  "sha256": "8565641edc77ce32cbc6d2dc3827037c8eed7c7e57ba631654bd3fd0622b3554",
   "notes": {
     "ko": "TubeGold v1.0.0 정식 릴리스 (macOS 14.4 이상 지원)",
     "en": "TubeGold v1.0.0 official release (macOS 14.4+)",

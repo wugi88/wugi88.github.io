@@ -60,9 +60,13 @@ const I18N = {
     thUtility: "시스템 라우팅 앱 ($45)",
     thDaw: "스튜디오 튜브 플러그인 ($149+)",
     row1: "타이달 · 애플뮤직 · 유튜브 즉시 적용",
+    row1Cons: "○ (가상 드라이버 필요)",
     row1Daw: "✕ (DAW 전용)",
     row1Tg: "✓ 무드라이버 직결 (48–192kHz)",
     row2: "진공관 물리 회로 + 실기 AI 신경망",
+    row2Cons: "✕ (단순 EQ/컴프레서)",
+    row2Util: "✕ (내장 튜브 엔진 없음)",
+    row2Daw: "△ (단일 프리앰프 위주)",
     row2Tg: "✓ WDF + ADAA + 트랜스 + LA-2A GRU",
     row3: "스피커 임피던스 · 우퍼 역기전력 결합",
     row3Tg: "✓ 출력관별 Z_out 양방향 결합",
@@ -90,7 +94,9 @@ const I18N = {
     fq3: "Q. 스피커 사용자와 헤드폰 사용자 모두 효과가 있나요?",
     fa3: "네. 스피커 청취 시에는 기본 켜짐인 [진공관 저역(S)]이 파워앰프-우퍼 상호작용을 재현하고, 헤드폰·이어폰 청취 시에는 [헤드폰(H)] 모드가 머릿속에 갇힌 소리를 눈앞 스피커처럼 자연스럽게 펼쳐줍니다.",
     fq4: "Q. 새 맥으로 바꿀 때 라이선스를 옮길 수 있나요?",
-    fa4: "네. 라이선스 1개로 맥 2대까지 동시 등록할 수 있으며, 앱 상단 [✓ PRO] 버튼을 눌러 [이 맥에서 라이선스 해제]를 클릭하면 언제든 새 맥으로 즉시 옮길 수 있습니다."
+    fa4: "네. 라이선스 1개로 맥 2대까지 동시 등록할 수 있으며, 앱 상단 [✓ PRO] 버튼을 눌러 [이 맥에서 라이선스 해제]를 클릭하면 언제든 새 맥으로 즉시 옮길 수 있습니다.",
+    footerPrivacy: "개인정보처리방침 & 환불 약관",
+    footerSupport: "고객 지원: wugi88@gmail.com"
   },
 
   en: {
@@ -150,9 +156,13 @@ const I18N = {
     thUtility: "Audio Routers ($45)",
     thDaw: "DAW Tube Plugins ($149+)",
     row1: "Works with TIDAL, Apple Music & YouTube",
+    row1Cons: "○ (Requires Virtual Driver)",
     row1Daw: "✕ (DAW Only)",
     row1Tg: "✓ Driverless Native (48–192kHz)",
     row2: "WDF Circuit Physics + Hardware Neural AI",
+    row2Cons: "✕ (Generic EQ / Comp)",
+    row2Util: "✕ (No Built-in Tube Engine)",
+    row2Daw: "△ (Preamp Waveshaper Only)",
     row2Tg: "✓ WDF + ADAA + J-A Core + LA-2A GRU",
     row3: "Reactive Speaker Z_out & Woofer Back-EMF",
     row3Tg: "✓ Per-Tube Bidirectional Coupling",
@@ -180,7 +190,9 @@ const I18N = {
     fq3: "Q. Does it work well on both speakers and headphones?",
     fa3: "Yes. For speakers, [Tube Bass (S)] (default ON) models real power-amp-to-woofer impedance coupling. For headphones, [Headphone (H)] projects trapped in-head sound naturally in front of you.",
     fq4: "Q. Can I move my license when I buy a new Mac?",
-    fa4: "Yes. Each license covers 2 Macs simultaneously, and clicking [✓ PRO] → [Deactivate on This Mac] frees a seat in one click anytime."
+    fa4: "Yes. Each license covers 2 Macs simultaneously, and clicking [✓ PRO] → [Deactivate on This Mac] frees a seat in one click anytime.",
+    footerPrivacy: "Privacy Policy & Refund Terms",
+    footerSupport: "Support: wugi88@gmail.com"
   },
 
   ja: {
@@ -240,9 +252,13 @@ const I18N = {
     thUtility: "音声ルーティング ($45)",
     thDaw: "DAW用真空管プラグイン ($149+)",
     row1: "TIDAL・Apple Music・YouTube即適用",
+    row1Cons: "○ (仮想ドライバ必要)",
     row1Daw: "✕ (DAW専用)",
     row1Tg: "✓ ドライバ不要直結 (48–192kHz)",
     row2: "真空管物理回路 + 実機AI神経網",
+    row2Cons: "✕ (単純なEQ/コンプ)",
+    row2Util: "✕ (真空管エンジンなし)",
+    row2Daw: "△ (プリアンプ単体のみ)",
     row2Tg: "✓ WDF + ADAA + J-A鉄心 + LA-2A GRU",
     row3: "スピーカーZ_out・ウーファー逆起電力",
     row3Tg: "✓ 出力管別 双方向結合",
@@ -270,7 +286,9 @@ const I18N = {
     fq3: "Q. スピーカーでもヘッドホンでも効果がありますか？",
     fa3: "はい。スピーカーでは［真空管低域(S)］がパワーアンプとウーファーの結合を再現し、ヘッドホンでは［ヘッドホン(H)］が頭内定位を自然に前方へ広げます。",
     fq4: "Q. 新しいMacへ買い替えた時はライセンスを移せますか？",
-    fa4: "はい。1ライセンスで2台まで同時利用でき、アプリ内の［このMacの認証を解除］から1クリックでいつでも移行できます。"
+    fa4: "はい。1ライセンスで2台まで同時利用でき、アプリ内の［このMacの認証を解除］から1クリックでいつでも移行できます。",
+    footerPrivacy: "プライバシーポリシー・返金規約",
+    footerSupport: "サポート: wugi88@gmail.com"
   },
 
   de: {
@@ -330,9 +348,13 @@ const I18N = {
     thUtility: "Audio-Router ($45)",
     thDaw: "DAW-Röhren-Plugins ($149+)",
     row1: "Sofort für TIDAL, Apple Music & YouTube",
+    row1Cons: "○ (Virtueller Treiber nötig)",
     row1Daw: "✕ (Nur DAW)",
     row1Tg: "✓ Treiberlos Nativ (48–192 kHz)",
     row2: "WDF-Schaltungsphysik + Hardware-KI",
+    row2Cons: "✕ (Einfacher EQ/Komp.)",
+    row2Util: "✕ (Keine Röhren-Engine)",
+    row2Daw: "△ (Nur Vorstufen-Sättigung)",
     row2Tg: "✓ WDF + ADAA + J-A + LA-2A GRU",
     row3: "Lautsprecher-Z_out & Tieftöner-Gegen-EMK",
     row3Tg: "✓ Bidirektionale Endstufen-Kopplung",
@@ -360,7 +382,9 @@ const I18N = {
     fq3: "Q. Ist TubeGold für Lautsprecher und Kopfhörer geeignet?",
     fa3: "Ja. [Röhrenbass (S)] modelliert die Endstufen-Lautsprecher-Kopplung, während [Kopfhörer (H)] die Im-Kopf-Lokalisation natürlich nach vorn öffnet.",
     fq4: "Q. Kann ich die Lizenz auf einen neuen Mac übertragen?",
-    fa4: "Ja. Jede Lizenz gilt für 2 Macs und lässt sich per Klick direkt in der App deaktivieren und übertragen."
+    fa4: "Ja. Jede Lizenz gilt für 2 Macs und lässt sich per Klick direkt in der App deaktivieren und übertragen.",
+    footerPrivacy: "Datenschutz & Rückgaberecht",
+    footerSupport: "Support: wugi88@gmail.com"
   }
 };
 
